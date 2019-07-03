@@ -1,7 +1,3 @@
-# List of useful CLI commands
-
----
-
 ## Quick start
 
 - run `wp core download` to install wordpress (or even better [`wp core install`](https://github.com/Raruto/wordpress-git#pro-tip---creating-a-new-db-in-mamp--install-a-new-wordpress-instance))
