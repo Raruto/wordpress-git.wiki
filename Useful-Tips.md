@@ -1,5 +1,3 @@
-## Useful Tips
-
 #### Pro Tip - "Creating a new DB in MAMP & Install a new Wordpress instance":
 
 1. `wp core download `**`--locale=it_IT`**
